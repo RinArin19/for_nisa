@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@700&family=Montserrat:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+    <div class="password-modal" id="passwordModal">
+        <div class="password-content">
+            <h2>Enter the secret code</h2>
+            <input type="password" class="password-input" id="passwordInput" placeholder="Our special word...">
+            <button class="submit-btn" id="submitPassword">Enter</button>
+        </div>
+    </div>
+
+    <div class="welcome-screen" id="welcomeScreen">
+        <h1 class="welcome-message">Welcome my love, enjoy your stay</h1>
+    </div>
+
+    <div class="container" id="mainContent" style="display: none;">
+        <div class="tabs">
+            <button class="tab active" data-tab="love-letter">
+                <span>❤️</span> Love Letter
+            </button>
+            <button class="tab" data-tab="music">
+                <span>🎵</span> Music
+            </button>
+            <button class="tab" data-tab="notes">
+                <span>📝</span> Notes
+            </button>
+            <button class="tab" data-tab="gallery">
+                <span>🌷</span> Gallery
+            </button>
+        </div>
+
+        <div class="content-area">
+            <div class="tab-content active" id="love-letter">
+                <h2>My Dearest</h2>
+                <div class="letter" id="loveLetter">
+                    <div class="letter-header">
+                        <h3>A Letter For You</h3>
+                        <span>👇 Click to open</span>
+                    </div>
+                    <div class="letter-content">
+                        <p>Nisa,</p>
+                        <p>Every day with you feels like a gentle dream I never want to wake up from. 
+                            Your smile brings light into my quietest moments, and your laughter is the sound I always look for.</p>
+                        <p>I treasure every moment we share—whether it’s our silly jokes or those deep conversations that make time slow down. 
+                            Being with you has shown me what comfort, warmth, and true happiness really feel like.</p>
+                        <p>Wherever life may lead us, please remember that my heart will always choose you.</p>
+                        <p>Forever for you</p>
+                        <p>Me</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="tab-content" id="music">
+                <h2>Songs that remind me of you</h2>
+                
+                <div id="songList"></div>
+                <div id="musicPlayer" style="display:none; margin-top:20px;">
+                    <iframe
+                    id="youtubePlayer"
+                    width="100%"
+                    height="220"
+                    src=""
+                    frameborder="0"
+                    allow="autoplay; encrypted-media"
+                    allowfullscreen>
+                </iframe>
+                </div>
+            </div>
+
+            <div class="tab-content" id="notes">
+                <h2>Some reminders</h2>
+                <div class="note">
+                    <p>Take good care of your health.</p>
+                </div>
+                <div class="note">
+                    <p>Don’t forget to eat on time.</p>
+                </div>
+                <div class="note">
+                    <p>If something’s on your mind, just tell me.</p>
+                </div>
+                <div class="note">
+                    <p>If you need anything, let me know.</p>
+                </div>
+                <div class="note">
+                    <p>Don’t forget to be happy.</p>
+                </div>
+                <div class="note">
+                    <p>Last but not least, stay happy, and always remember that I’ll be right here for you, no matter what.</p>
+                </div>
+            </div>
+
+            <div class="tab-content" id="gallery">
+                <h2>Flowers for you</h2>
+                <div class="gallery">
+                    <div class="gallery-item">
+                        <img src="https://drive.google.com/thumbnail?id=1hwrG7_Zpo99IjXoBmZrLGg3SoWba74jg&sz=w1000">
+                    </div>
+                    <div class="gallery-item">
+                        <iframe
+                            src="https://drive.google.com/file/d/14tVKrtHkk1p8vrbXXxoPpiFi8QHmiReZ/preview"
+                            width="100%"
+                            height="315"
+                            allow="autoplay"
+                            allowfullscreen>                         >
+                        </iframe>
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://drive.google.com/thumbnail?id=1Ji73PeYc3AxJkaq7kFFnxw32UPaZ9ZY0&sz=w1000">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://drive.google.com/thumbnail?id=1yxIHAG5lJXJ10WAZ1JYH5L5ulJjb_VMo&sz=w1000">
+                    </div>
+                    <div class="gallery-item">
+                        <img src="https://drive.google.com/thumbnail?id=1KAMmozRdgrG4TgQnV_G8oWoXj1is2Ecw&sz=w1000">
+                    </div>
+                    <div class="gallery-item">
+                        <img
+                            src="https://drive.google.com/thumbnail?id=1AqMxOIS04vEfu2lSA0-7G18DK1JeAByz&sz=w1000">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="heart" style="top: 10%; left: 5%;">❤️</div>
+    <div class="heart" style="top: 20%; right: 10%;">❤️</div>
+    <div class="heart" style="bottom: 15%; left: 15%;">❤️</div>
+    <div class="teddy-bear" style="top: 30%; left: 10%;">🧸</div>
+    <div class="teddy-bear" style="bottom: 10%; right: 5%;">🧸</div>
+
+    <script src="./script.js"></script>
+</body>
+
+</html>
